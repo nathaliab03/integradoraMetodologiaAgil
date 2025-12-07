@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             question: "3. No time Scrum, quem é o responsável por definir a ordem de prioridade dos itens a serem trabalhados?",
             options: ["Scrum Master", "Time de Desenvolvimento", "Product Owner", "Cliente"],
-            answer: "Product Owner"
+            answer: "Product Owner"     
         },
         {
             question: "4. Qual evento do Scrum possui o objetivo de inspecionar o próprio processo e criar um plano de melhoria para a próxima Sprint?",
