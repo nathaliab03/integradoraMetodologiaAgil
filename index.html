@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostila Ágil - Scrum e Kanban</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>🚀 Apostila: Metodologias Ágeis</h1>
+        <p>Fundamentos, Scrum, Kanban e Prática para Estudantes</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li>
+                <a href="#fundamentos">I. Fundamentos Ágeis</a>
+                <ul class="submenu">
+                    <li><a href="#fundamentos-1">O que é Ágil?</a></li>
+                    <li><a href="#fundamentos-2">Manifesto Ágil</a></li>
+                </ul>
+            </li>
+            
+            <li>
+                <a href="#scrum">II. Scrum</a>
+                <ul class="submenu">
+                    <li><a href="#scrum-pilares">Pilares e Papéis</a></li>
+                    <li><a href="#scrum-eventos">Eventos (Sprints)</a></li>
+                </ul>
+            </li>
+            
+            <li>
+                <a href="#kanban">III. Kanban</a>
+                <ul class="submenu">
+                    <li><a href="#kanban-principios">Princípios e WIP</a></li>
+                    <li><a href="#kanban-vs-scrum">Kanban vs. Scrum</a></li>
+                </ul>
+            </li>
+            
+            <li>
+                <a href="#pratica">IV. Prática e Dinâmicas</a>
+                <ul class="submenu">
+                    <li><a href="#pratica-dinamicas">Exercícios Práticos</a></li>
+                    <li><a href="#pratica-videos">Vídeos de Apoio</a></li>
+                </ul>
+            </li>
+            
+            <li><a href="#simulado">V. Simulado</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="fundamentos">
+            <h2>I. Fundamentos e Mentalidade Ágil</h2>
+            
+            <details id="fundamentos-1" open>
+                <summary>1. O que são Metodologias Ágeis?</summary>
+                <p><strong>1.1. Definição:</strong> Conjunto de práticas e <em>frameworks</em> de trabalho que priorizam a <strong>entrega rápida e contínua</strong> de valor, a <strong>adaptação a mudanças</strong> e a <strong>colaboração</strong> intensa com o cliente/usuário.</p>
+                <p><strong>1.2. Crise dos Métodos Tradicionais (Cascata/Waterfall):</strong> Foco em planejamento extenso, dificuldade em lidar com mudanças e entrega do produto final apenas no fim do projeto. O Ágil surge como resposta a essa rigidez.</p>
+            </details>
+
+            <details id="fundamentos-2">
+                <summary>2. O Manifesto Ágil (A Base de Tudo)</summary>
+                <h3>2.1. Quatro Valores Principais:</h3>
+                <ul>
+                    <li><strong>Indivíduos e interações</strong> mais que processos e ferramentas.</li>
+                    <li><strong>Software (ou Produto) em funcionamento</strong> mais que documentação abrangente.</li>
+                    <li><strong>Colaboração com o cliente</strong> mais que negociação de contratos.</li>
+                    <li><strong>Responder a mudanças</strong> mais que seguir um plano.</li>
+                </ul>
+                <h3>2.2. Os Doze Princípios (Guia):</h3>
+                <ol>
+                    <li>Satisfazer o cliente com entregas rápidas e contínuas.</li>
+                    <li>Aceitar mudanças de requisitos, mesmo tardiamente.</li>
+                    <li>Entregar frequentemente software (ou partes do produto) funcionando.</li>
+                    <li>Colaboração diária entre pessoas de negócio e desenvolvedores.</li>
+                    <li>Construir projetos em torno de indivíduos motivados.</li>
+                    <li>Conversa face a face é a forma mais eficiente de transmitir informação.</li>
+                    <li>O software funcionando é a principal medida de progresso.</li>
+                    <li>Desenvolvimento sustentável, mantendo um ritmo constante.</li>
+                    <li>Atenção contínua à excelência técnica e bom design.</li>
+                    <li>Simplicidade – a arte de maximizar a quantidade de trabalho não realizado.</li>
+                    <li>As melhores arquiteturas, requisitos e <em>designs</em> emergem de times auto-organizáveis.</li>
+                    <li>Em intervalos regulares, o time reflete sobre como se tornar mais eficaz e ajusta seu comportamento.</li>
+                </ol>
+            </details>
+            
+            <details>
+                <summary>3. Diferença entre Ágil, Framework e Metodologia</summary>
+                <p>O <strong>Ágil</strong> é a <strong>mentalidade</strong> (o "como pensar"). O <strong>Scrum</strong> ou <strong>Kanban</strong> são <em>frameworks</em> ou estruturas que aplicam essa mentalidade (o "como fazer").</p>
+            </details>
+        </section>
+
+        <hr>
+
+        <section id="scrum">
+            <h2>II. O Framework Ágil Mais Popular: Scrum</h2>
+            
+            <details id="scrum-pilares">
+                <summary>1. Pilares e Papéis (O Time Scrum)</summary>
+                <h3>Pilares:</h3>
+                <ul>
+                    <li><strong>Transparência</strong></li>
+                    <li><strong>Inspeção</strong></li>
+                    <li><strong>Adaptação</strong></li>
+                </ul>
+                <h3>Papéis:</h3>
+                <ul>
+                    <li><strong>Product Owner (PO):</strong> Define o "o quê" (prioridade e valor).</li>
+                    <li><strong>Scrum Master (SM):</strong> Define o "como" (remove impedimentos e garante o Scrum).</li>
+                    <li><strong>Time de Desenvolvimento:</strong> O "fazer" (equipe autogerenciável e multifuncional).</li>
+                </ul>
+            </details>
+
+            <details id="scrum-eventos">
+                <summary>2. Eventos (Reuniões) e Artefatos</summary>
+                <p>O coração é a <strong>Sprint</strong> (ciclo de trabalho de 1-4 semanas).</p>
+                <h3>Eventos:</h3>
+                <ul>
+                    <li><strong>Sprint Planning</strong></li>
+                    <li><strong>Daily Scrum (15 min)</strong></li>
+                    <li><strong>Sprint Review</strong></li>
+                    <li><strong>Sprint Retrospective</strong></li>
+                </ul>
+                <h3>Artefatos:</h3>
+                <ul>
+                    <li><strong>Product Backlog</strong></li>
+                    <li><strong>Sprint Backlog</strong></li>
+                    <li><strong>Incremento</strong></li>
+                </ul>
+                
+
+            <img src="https://odonodoproduto.com/wp-content/uploads/2022/01/Framework-Scrum.png" alt="Ciclo do Scrum" style="max-width:100%;height:auto;">
+
+            </details>
+        </section>
+
+        <hr>
+
+        <section id="kanban">
+            <h2>III. O Framework Ágil Visual: Kanban</h2>
+            
+            <details id="kanban-principios">
+                <summary>1. Princípios Básicos, WIP e Quadro</summary>
+                <ul>
+                    <li><strong>Visualizar o Fluxo de Trabalho:</strong> Usar um quadro (Kanban Board).</li>
+                    <li><strong>Limitar o Trabalho em Progresso (WIP):</strong> Foco em terminar o que começou antes de começar algo novo.</li>
+                </ul>
+                <p>Colunas Mínimas: <strong>A Fazer</strong>, <strong>Em Andamento (COM LIMITE WIP)</strong>, <strong>Concluído</strong>.</p>
+                
+            </details>
+            
+            <details id="kanban-vs-scrum">
+                <summary>2. Diferença Chave Scrum vs. Kanban</summary>
+                <h3>Tabela Comparativa Aprimorada</h3>
+                <table>
+                    <thead>
+                        <tr><th>Critério</th><th>Scrum</th><th>Kanban</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>Ritmo de Entrega</strong></td><td>Fixo (Sprints de 1-4 semanas)</td><td>Contínuo (Flow), a qualquer momento</td></tr>
+                        <tr><td><strong>Mudanças</strong></td><td>Evitadas durante a Sprint (Foco na estabilidade)</td><td>Bem-vindas a qualquer momento (Foco na flexibilidade)</td></tr>
+                        <tr><td><strong>Limitação do Trabalho</strong></td><td>Pelo que cabe no tempo da Sprint (Timebox)</td><td>Pelo limite de <em>WIP</em> nas colunas (Capacidade)</td></tr>
+                        <tr><td><strong>Papéis Fixo</strong></td><td>Sim (PO, SM e Dev Team)</td><td>Não (Os papéis existentes são mantidos)</td></tr>
+                        <tr><td><strong>Métricas</strong></td><td>Velocidade (Itens finalizados por Sprint)</td><td>Lead Time e Throughput (Tempo e volume de entrega)</td></tr>
+                    </tbody>
+                </table>
+            </details>
+        </section>
+
+        <hr>
+
+        <section id="pratica">
+            <h2>IV. Exercícios, Dinâmicas e Recursos de Estudo</h2>
+            
+            <details id="pratica-dinamicas">
+                <summary>1. 💡 Ideias de Exercícios Práticos e Dinâmicas</summary>
+                
+                <h3>Dinâmica: O LEGO Scrum</h3>
+                <p>Simulação de <strong>Sprints</strong> com LEGO para aplicar papéis, eventos e ciclos curtos de feedback.</p>
+                
+                <h3>Dinâmica: Kanban Pessoal</h3>
+                <p>Aplicação do <strong>Kanban</strong> na gestão de estudos com <strong>WIP Limit (máx. 2)</strong> para forçar o foco e o término das tarefas.</p>
+                
+                <h3>Exercício: Priorização Ágil (MVP)</h3>
+                <p>Entender o <strong>Produto Mínimo Viável (MVP)</strong>, entregando a versão mais simples que gera valor primeiro (ex: do skate ao carro de luxo).</p>
+            </details>
+
+            <details id="pratica-videos">
+            <summary>2. 📺 Vídeos de Apoio Sugeridos</summary>
+            
+            <h4>1. O Que é Manifesto Ágil? (Os 12 Princípios do Manifesto Ágil | Metodologia Ágil)</h4>
+            <div class="video-container">
+                <iframe width="1732" height="701" src="https://www.youtube.com/embed/Fi6CyA02NNo" title="O Que é Manifesto Ágil? (Os 12 Princípios do Manifesto Ágil | Metodologia Ágil)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            
+            <h4>2. Tudo sobre os Elementos do Scrum - Papéis, Eventos e Artefatos</h4>
+            <div class="video-container">
+                <iframe width="1732" height="701" src="https://www.youtube.com/embed/6xGQ94L3LVc" title="Tudo sobre os Elementos do Scrum - Papéis, Eventos e Artefatos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            
+            <h4>3. Curso FUNDAMENTOS DO MÉTODO KANBAN - CANAL VALOR</h4>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=6C1tddsuaS7LQdNO&amp;list=PL7NDvV6PnYODxmMU4-E4hpLkvhG3mP4u_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </details>
+        </section>
+
+        <hr>
+        
+        <section id="simulado">
+            <h2>🧠 V. Simulado de Conhecimento Ágil (15 Questões)</h2>
+            <p>Teste seus conhecimentos. Ao selecionar uma resposta, você receberá feedback imediato.</p>
+            
+            <form id="quiz-form">
+                </form>
+            
+            <button id="submit-quiz">Finalizar Simulado</button>
+            <div id="quiz-result"></div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <h4>VI. Referências Bibliográficas</h4>
+        <ul>
+            <li>Schwaber, Ken; Sutherland, Jeff. O Guia do Scrum (The Scrum Guide).</li>
+            <li>Ries, Eric. The Lean Startup.</li>
+            <li>Anderson, David J. Kanban: Mudança Evolucionária de Sucesso para seu Negócio de Tecnologia.</li>
+        </ul>
+        <p>&copy; 2025 Apostila Ágil - Material Educacional.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>     

@@ -1,0 +1,297 @@
+/* Paleta de Cores:
+ * --p1: #6b86d1 (Roxo/azul claro)
+ * --p2: #9f71c7 (Roxo Médio)
+ * --p3: #2f7cd8 (Azul Vivo)
+ * --p4: #0082cc (Azul Médio)
+ * --p5: #0080a2 (Azul Escuro/Ciano)
+ */
+
+:root {
+    --p1: #6b86d1;
+    --p2: #9f71c7;
+    --p3: #2f7cd8;
+    --p4: #0082cc;
+    --p5: #0080a2;
+    --text-dark: #333;
+    --text-light: #fff;
+    --bg-light: #f4f4f9;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+header {
+    background: linear-gradient(135deg, var(--p4), var(--p5));
+    color: var(--text-light);
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+nav {
+    background-color: var(--p3);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    position: relative;
+}
+
+nav li a {
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+}
+
+nav li a:hover {
+    background-color: var(--p2);
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--p2);
+    min-width: 220px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    border-top: 2px solid var(--p1);
+}
+
+.submenu li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.submenu li a {
+    padding: 12px 20px;
+    color: var(--text-light);
+}
+
+.submenu li a:hover {
+    background-color: var(--p1);
+}
+
+nav li:hover > .submenu {
+    display: block;
+}
+
+strong, b {
+    color: var(--p4);     font-weight: 700;
+}
+
+em, i {
+    color: var(--p1);     font-style: italic;
+}
+
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: var(--text-light);
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: var(--p5);
+    border-bottom: 2px solid var(--p1);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+h3 {
+    color: var(--p4);
+    text-align: center;
+    margin: 1rem;
+}
+
+details {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    scroll-margin-top: 80px;
+}
+
+summary {
+    background-color: var(--p1);
+    color: var(--text-light);
+    padding: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+details[open] summary {
+    background-color: var(--p2);
+}
+
+summary::before {
+    content: '▶';
+    display: inline-block;
+    margin-right: 10px;
+    transition: transform 0.3s;
+}
+
+details[open] summary::before {
+    content: '▼';
+}
+
+details ul, details ol {
+    padding-left: 0;     margin: 0;
+}
+
+details p, details ul, details ol, details table {
+        padding: 15px 20px; 
+    background-color: var(--bg-light);
+    border-top: 1px solid #eee;
+}
+
+details ul li, details ol li {
+    margin-left: 20px; }
+
+
+#quiz-form {
+    padding: 20px 0;
+}
+
+.question-block {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    transition: border-color 0.3s;
+}
+
+.question-block p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: var(--p4);
+}
+
+.option-label {
+    display: block;
+    margin: 5px 0;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.option-label:hover {
+    background-color: #eef;
+}
+
+#submit-quiz {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: var(--p3);
+    color: var(--text-light);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#submit-quiz:hover {
+    background-color: var(--p5);
+}
+
+#quiz-result {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #e0f7fa;
+    color: var(--text-dark);
+    display: none;
+}
+
+.correct-feedback {
+    background-color: #d4edda !important;
+    border-color: #4CAF50 !important;
+}
+
+.incorrect-feedback {
+    background-color: #f8d7da !important;
+    border-color: #f44336 !important;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: var(--p5);
+    color: var(--text-light);
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), var(--p1), rgba(0, 0, 0, 0));
+    margin: 30px 0;
+}
+
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;     height: 0;
+    margin-bottom: 20px;
+    background-color: #000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* ... (Restante das seções do CSS) ... */
